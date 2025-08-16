@@ -1,0 +1,769 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0DF1EA462E4F9C00006B8548 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0DF1EA452E4F9C00006B8548 /* WidgetKit.framework */; };
+		0DF1EA482E4F9C00006B8548 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0DF1EA472E4F9C00006B8548 /* SwiftUI.framework */; };
+		0DF1EA562E4F9C01006B8548 /* YearAtAGlanceWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 0DF1EA432E4F9C00006B8548 /* YearAtAGlanceWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0DF1EA232E4F998B006B8548 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0DF1EA0C2E4F998A006B8548 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0DF1EA132E4F998A006B8548;
+			remoteInfo = "Annual Calendar";
+		};
+		0DF1EA2D2E4F998B006B8548 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0DF1EA0C2E4F998A006B8548 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0DF1EA132E4F998A006B8548;
+			remoteInfo = "Annual Calendar";
+		};
+		0DF1EA542E4F9C01006B8548 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0DF1EA0C2E4F998A006B8548 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0DF1EA422E4F9C00006B8548;
+			remoteInfo = YearAtAGlanceWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		0DF1EA5B2E4F9C01006B8548 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				0DF1EA562E4F9C01006B8548 /* YearAtAGlanceWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0DF1EA142E4F998A006B8548 /* Annual Calendar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Annual Calendar.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		0DF1EA222E4F998B006B8548 /* Annual CalendarTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Annual CalendarTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		0DF1EA2C2E4F998B006B8548 /* Annual CalendarUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Annual CalendarUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		0DF1EA432E4F9C00006B8548 /* YearAtAGlanceWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = YearAtAGlanceWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		0DF1EA452E4F9C00006B8548 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		0DF1EA472E4F9C00006B8548 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		0DF1EA572E4F9C01006B8548 /* Exceptions for "YearAtAGlanceWidget" folder in "YearAtAGlanceWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 0DF1EA422E4F9C00006B8548 /* YearAtAGlanceWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		0DF1EA162E4F998A006B8548 /* Annual Calendar */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Annual Calendar";
+			sourceTree = "<group>";
+		};
+		0DF1EA252E4F998B006B8548 /* Annual CalendarTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Annual CalendarTests";
+			sourceTree = "<group>";
+		};
+		0DF1EA2F2E4F998B006B8548 /* Annual CalendarUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Annual CalendarUITests";
+			sourceTree = "<group>";
+		};
+		0DF1EA492E4F9C00006B8548 /* YearAtAGlanceWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				0DF1EA572E4F9C01006B8548 /* Exceptions for "YearAtAGlanceWidget" folder in "YearAtAGlanceWidgetExtension" target */,
+			);
+			path = YearAtAGlanceWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0DF1EA112E4F998A006B8548 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0DF1EA1F2E4F998B006B8548 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0DF1EA292E4F998B006B8548 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0DF1EA402E4F9C00006B8548 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0DF1EA482E4F9C00006B8548 /* SwiftUI.framework in Frameworks */,
+				0DF1EA462E4F9C00006B8548 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0DF1EA0B2E4F998A006B8548 = {
+			isa = PBXGroup;
+			children = (
+				0DF1EA162E4F998A006B8548 /* Annual Calendar */,
+				0DF1EA252E4F998B006B8548 /* Annual CalendarTests */,
+				0DF1EA2F2E4F998B006B8548 /* Annual CalendarUITests */,
+				0DF1EA492E4F9C00006B8548 /* YearAtAGlanceWidget */,
+				0DF1EA442E4F9C00006B8548 /* Frameworks */,
+				0DF1EA152E4F998A006B8548 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		0DF1EA152E4F998A006B8548 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0DF1EA142E4F998A006B8548 /* Annual Calendar.app */,
+				0DF1EA222E4F998B006B8548 /* Annual CalendarTests.xctest */,
+				0DF1EA2C2E4F998B006B8548 /* Annual CalendarUITests.xctest */,
+				0DF1EA432E4F9C00006B8548 /* YearAtAGlanceWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0DF1EA442E4F9C00006B8548 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				0DF1EA452E4F9C00006B8548 /* WidgetKit.framework */,
+				0DF1EA472E4F9C00006B8548 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0DF1EA132E4F998A006B8548 /* Annual Calendar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0DF1EA362E4F998B006B8548 /* Build configuration list for PBXNativeTarget "Annual Calendar" */;
+			buildPhases = (
+				0DF1EA102E4F998A006B8548 /* Sources */,
+				0DF1EA112E4F998A006B8548 /* Frameworks */,
+				0DF1EA122E4F998A006B8548 /* Resources */,
+				0DF1EA5B2E4F9C01006B8548 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0DF1EA552E4F9C01006B8548 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				0DF1EA162E4F998A006B8548 /* Annual Calendar */,
+			);
+			name = "Annual Calendar";
+			packageProductDependencies = (
+			);
+			productName = "Annual Calendar";
+			productReference = 0DF1EA142E4F998A006B8548 /* Annual Calendar.app */;
+			productType = "com.apple.product-type.application";
+		};
+		0DF1EA212E4F998B006B8548 /* Annual CalendarTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0DF1EA392E4F998B006B8548 /* Build configuration list for PBXNativeTarget "Annual CalendarTests" */;
+			buildPhases = (
+				0DF1EA1E2E4F998B006B8548 /* Sources */,
+				0DF1EA1F2E4F998B006B8548 /* Frameworks */,
+				0DF1EA202E4F998B006B8548 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0DF1EA242E4F998B006B8548 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				0DF1EA252E4F998B006B8548 /* Annual CalendarTests */,
+			);
+			name = "Annual CalendarTests";
+			packageProductDependencies = (
+			);
+			productName = "Annual CalendarTests";
+			productReference = 0DF1EA222E4F998B006B8548 /* Annual CalendarTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		0DF1EA2B2E4F998B006B8548 /* Annual CalendarUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0DF1EA3C2E4F998B006B8548 /* Build configuration list for PBXNativeTarget "Annual CalendarUITests" */;
+			buildPhases = (
+				0DF1EA282E4F998B006B8548 /* Sources */,
+				0DF1EA292E4F998B006B8548 /* Frameworks */,
+				0DF1EA2A2E4F998B006B8548 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0DF1EA2E2E4F998B006B8548 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				0DF1EA2F2E4F998B006B8548 /* Annual CalendarUITests */,
+			);
+			name = "Annual CalendarUITests";
+			packageProductDependencies = (
+			);
+			productName = "Annual CalendarUITests";
+			productReference = 0DF1EA2C2E4F998B006B8548 /* Annual CalendarUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		0DF1EA422E4F9C00006B8548 /* YearAtAGlanceWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0DF1EA582E4F9C01006B8548 /* Build configuration list for PBXNativeTarget "YearAtAGlanceWidgetExtension" */;
+			buildPhases = (
+				0DF1EA3F2E4F9C00006B8548 /* Sources */,
+				0DF1EA402E4F9C00006B8548 /* Frameworks */,
+				0DF1EA412E4F9C00006B8548 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				0DF1EA492E4F9C00006B8548 /* YearAtAGlanceWidget */,
+			);
+			name = YearAtAGlanceWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = YearAtAGlanceWidgetExtension;
+			productReference = 0DF1EA432E4F9C00006B8548 /* YearAtAGlanceWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0DF1EA0C2E4F998A006B8548 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					0DF1EA132E4F998A006B8548 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					0DF1EA212E4F998B006B8548 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 0DF1EA132E4F998A006B8548;
+					};
+					0DF1EA2B2E4F998B006B8548 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 0DF1EA132E4F998A006B8548;
+					};
+					0DF1EA422E4F9C00006B8548 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+				};
+			};
+			buildConfigurationList = 0DF1EA0F2E4F998A006B8548 /* Build configuration list for PBXProject "Annual Calendar" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 0DF1EA0B2E4F998A006B8548;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 0DF1EA152E4F998A006B8548 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0DF1EA132E4F998A006B8548 /* Annual Calendar */,
+				0DF1EA212E4F998B006B8548 /* Annual CalendarTests */,
+				0DF1EA2B2E4F998B006B8548 /* Annual CalendarUITests */,
+				0DF1EA422E4F9C00006B8548 /* YearAtAGlanceWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0DF1EA122E4F998A006B8548 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0DF1EA202E4F998B006B8548 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0DF1EA2A2E4F998B006B8548 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0DF1EA412E4F9C00006B8548 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0DF1EA102E4F998A006B8548 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0DF1EA1E2E4F998B006B8548 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0DF1EA282E4F998B006B8548 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0DF1EA3F2E4F9C00006B8548 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0DF1EA242E4F998B006B8548 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0DF1EA132E4F998A006B8548 /* Annual Calendar */;
+			targetProxy = 0DF1EA232E4F998B006B8548 /* PBXContainerItemProxy */;
+		};
+		0DF1EA2E2E4F998B006B8548 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0DF1EA132E4F998A006B8548 /* Annual Calendar */;
+			targetProxy = 0DF1EA2D2E4F998B006B8548 /* PBXContainerItemProxy */;
+		};
+		0DF1EA552E4F9C01006B8548 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0DF1EA422E4F9C00006B8548 /* YearAtAGlanceWidgetExtension */;
+			targetProxy = 0DF1EA542E4F9C01006B8548 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0DF1EA342E4F998B006B8548 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		0DF1EA352E4F998B006B8548 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		0DF1EA372E4F998B006B8548 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Annual Calendar/Annual_Calendar.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Paco.Annual-Calendar";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Debug;
+		};
+		0DF1EA382E4F998B006B8548 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Annual Calendar/Annual_Calendar.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Paco.Annual-Calendar";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Release;
+		};
+		0DF1EA3A2E4F998B006B8548 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Paco.Annual-CalendarTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Annual Calendar.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Annual Calendar";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Debug;
+		};
+		0DF1EA3B2E4F998B006B8548 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Paco.Annual-CalendarTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Annual Calendar.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Annual Calendar";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Release;
+		};
+		0DF1EA3D2E4F998B006B8548 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Paco.Annual-CalendarUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_TARGET_NAME = "Annual Calendar";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Debug;
+		};
+		0DF1EA3E2E4F998B006B8548 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Paco.Annual-CalendarUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_TARGET_NAME = "Annual Calendar";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Release;
+		};
+		0DF1EA592E4F9C01006B8548 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = YearAtAGlanceWidget/YearAtAGlanceWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = YearAtAGlanceWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = YearAtAGlanceWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Paco.Annual-Calendar.YearAtAGlanceWidget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		0DF1EA5A2E4F9C01006B8548 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = YearAtAGlanceWidget/YearAtAGlanceWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = YearAtAGlanceWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = YearAtAGlanceWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Paco.Annual-Calendar.YearAtAGlanceWidget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0DF1EA0F2E4F998A006B8548 /* Build configuration list for PBXProject "Annual Calendar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0DF1EA342E4F998B006B8548 /* Debug */,
+				0DF1EA352E4F998B006B8548 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0DF1EA362E4F998B006B8548 /* Build configuration list for PBXNativeTarget "Annual Calendar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0DF1EA372E4F998B006B8548 /* Debug */,
+				0DF1EA382E4F998B006B8548 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0DF1EA392E4F998B006B8548 /* Build configuration list for PBXNativeTarget "Annual CalendarTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0DF1EA3A2E4F998B006B8548 /* Debug */,
+				0DF1EA3B2E4F998B006B8548 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0DF1EA3C2E4F998B006B8548 /* Build configuration list for PBXNativeTarget "Annual CalendarUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0DF1EA3D2E4F998B006B8548 /* Debug */,
+				0DF1EA3E2E4F998B006B8548 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0DF1EA582E4F9C01006B8548 /* Build configuration list for PBXNativeTarget "YearAtAGlanceWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0DF1EA592E4F9C01006B8548 /* Debug */,
+				0DF1EA5A2E4F9C01006B8548 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0DF1EA0C2E4F998A006B8548 /* Project object */;
+}
